@@ -1,0 +1,29 @@
+#!/bin/bash
+#SBATCH --job-name=genomeQC
+#SBATCH --nodelist=bioinfo12
+#SBATCH --mail-type=END,FAIL
+#SBATCH --mail-user=ava.geigle1@marist.edu
+#SBATCH --nodes=1                   # One node per task
+#SBATCH --ntasks=1                  # One task per job
+#SBATCH --cpus-per-task=6          # Threads
+#SBATCH --time=4:00:00             # Extra time just in case
+#SBATCH -e genomeQC.err
+#SBATCH -o genomeQC.out
+
+# 1 - Load any necessary conda environments
+
+source ~/miniconda3/bin/activate checkm2
+
+# 2 - Configure Paths [CHANGE THESE!!!]
+
+GENOMES=/home/bioinfo12/scratch/DEPTH_PROJECT/01_MAGS_CLEAN
+OUTPUT_DIR=/home/bioinfo12/scratch/DEPTH_PROJECT/02_CHECKM
+
+# 3 - Pipeline
+
+checkm2 predict \
+--threads $SLURM_CPUS_PER_TASK \
+--input $GENOMES \
+--output-directory $OUTPUT_DIR/CHECKM2_OUTPUT \
+--database_path /mnt/classroom_shared/workspace/CheckM2_Database/uniref100.KO.1.dmnd \
+-x fa   # Change this if necessary
