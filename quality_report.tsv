@@ -1,0 +1,5 @@
+Name	Completeness	Contamination	Completeness_Model_Used	Translation_Table_Used	Coding_Density	Contig_N50	Average_Gene_Length	Genome_Size	GC_Content	Total_Coding_Sequences	Total_Contigs	Max_Contig_Length	Additional_Notes
+clean_3	99.95	0.11	Neural Network (Specific Model)	11	0.933	335250	338.22857142857146	3270276	0.36	3010	27	533281	None
+gyre	78.21	5.96	Neural Network (Specific Model)	11	0.912	4834	259.5558169934641	3257954	0.37	3825	837	31227	None
+luzon	99.89	0.27	Neural Network (Specific Model)	11	0.933	486603	337.0958951362539	3138370	0.36	2899	12	621631	None
+philippine_sea	91.57	1.28	Neural Network (Specific Model)	11	0.928	8850	291.1607311692405	2980329	0.36	3173	485	67939	None
