@@ -41,6 +41,31 @@ NCBI Psychroserpens Genomes
 Yan et al. (2021) — Western Pacific Ocean genome data
 Poff et al. (2021) — North Pacific Gyre genome data
 
+## Data Availability and Accession Numbers
 
+### Original Metagenomic Sequencing Data (BAT)
 
+The original MAG (clean_3.fa) was reconstructed from metagenomic sequencing data obtained from the bathypelagic layer of the northeastern Indian Ocean (Wang et al. 2024).
 
+- Sample ID: E87-31-2000
+- Sampling Depth: 2,000 m
+- Estimated Absolute Hydrostatic Pressure: 20.37 MPa
+- SRA Run Accession: [SRR26502662](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26502662)
+- SRA Experiment: [SRX22206493](https://www.ncbi.nlm.nih.gov/sra/?term=SRX22206493)
+- SRA Project: [SRP468222](https://www.ncbi.nlm.nih.gov/sra/?term=SRP468222)
+- BioProject: [PRJNA1031568](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031568)
+- Original Publication: [Wang et al. 2024](https://doi.org/10.1038/s41597-024-02939-4)
+
+### Publicly Available Reference MAGs
+
+The following Psychroserpens MAGs were obtained from NCBI for comparative analysis.
+
+| Environment | MAG ID | Depth (m) | Genome Accession | BioSample |
+|---|---|---:|---|---|
+| Philippine Sea | HXMU1425-1 | 25 | [GCA_017641185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_017641185.1/) | [SAMN16237298](https://www.ncbi.nlm.nih.gov/biosample/SAMN16237298) |
+| Luzon Strait | HCUG1430-5 | 150 | [GCA_017644225.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_017644225.1/) | [SAMN16237215](https://www.ncbi.nlm.nih.gov/biosample/SAMN16237215) |
+| North Pacific Gyre | DT_96 | 4,000 | [JABSRW000000000.1](https://www.ncbi.nlm.nih.gov/nuccore/JABSRW000000000) | [SAMN14675784](https://www.ncbi.nlm.nih.gov/biosample/SAMN14675784) |
+
+### Code Availability
+
+Notice: Analysis scripts, MAG sequences, genome quality reports, protein sequences, multiple sequence alignments, and phylogenetic files are available within this repository to support the reproducibility of this study.
