@@ -32,7 +32,7 @@ gyre sample had hits of two different PKS gene regions, with two called biosynth
 The BAT sample and Luzon PKSs clustered together in the protein phylogeny 
 
 Conclusion/Future Direction:
-Further analysis of the gyre PKSs clusters would be necessary to establish possible correlation between polyketide specific biosynthetic potential and deep ocean enviornments
+Further analysis of the gyre PKSs clusters would be necessary to establish possible correlation between polyketide specific biosynthetic potential and deep ocean environments
 Obtain and analyze additional genomes of varying ocean depth and assess polyketide potential 
 Analyze different environmental conditions (ex: salinity) on varying polyketide potential 
 
